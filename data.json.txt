@@ -1,0 +1,74 @@
+[
+    {
+        "nome": "Charles Darwin",
+        "email": "CharlesDarwin@gmail.com",
+        "password": "$2y$12$2IcnzyX0EfyY2bcyYH3nRus5uXWt3HEs6dW04Z4i8I8ujyV9rkAg2",
+        "data_login": "21:39:17 08\/10\/2025",
+        "token": "612f95e27dd81e5b6ec915d1ec84af84",
+        "emissor": null,
+        "pontos": 4,
+        "imageNum": 5,
+        "receptores": [
+            {
+                "nome": "John Locke",
+                "data_login": "21:39:56 08\/10\/2025",
+                "imageNum": 2
+            },
+            {
+                "nome": "Herobrine",
+                "data_login": "21:41:17 08\/10\/2025",
+                "imageNum": 5
+            },
+            {
+                "nome": "Michelangelo",
+                "data_login": "21:41:42 08\/10\/2025",
+                "imageNum": 0
+            },
+            {
+                "nome": "Charles Emmanuel",
+                "data_login": "21:42:15 08\/10\/2025",
+                "imageNum": 3
+            }
+        ]
+    },
+    {
+        "nome": "John Locke",
+        "email": "JohnLocke@gmail.com",
+        "password": "$2y$12$X0r69m\/y8CSqfZYcWyQ1mOD8MFt2U3aPwp5jp2eXfGO8IvUZ7\/iCe",
+        "data_login": "21:39:56 08\/10\/2025",
+        "token": "756b91106315bced538dbd57a989ecac",
+        "emissor": "Charles Darwin",
+        "pontos": 0,
+        "imageNum": 2
+    },
+    {
+        "nome": "Herobrine",
+        "email": "Herobrine@gmail.com",
+        "password": "$2y$12$miGKPiwCLGSdgcsNq9RPtuxC.rUWObNzWK01KbKr4F2CDaDiC3juC",
+        "data_login": "21:41:17 08\/10\/2025",
+        "token": "bb447a1a7f7d5afca8cc7592b7f51875",
+        "emissor": "Charles Darwin",
+        "pontos": 0,
+        "imageNum": 5
+    },
+    {
+        "nome": "Michelangelo",
+        "email": "Michelangelo@hotmail.com",
+        "password": "$2y$12$Zbk7QeQIDrIlIlBQRqdOWuRF4h5cDg2Je8r2eHe9AYCuMn3dHy0k.",
+        "data_login": "21:41:42 08\/10\/2025",
+        "token": "ccab93a2caf08cfb27e2a8e6160c2130",
+        "emissor": "Charles Darwin",
+        "pontos": 0,
+        "imageNum": 0
+    },
+    {
+        "nome": "Charles Emmanuel",
+        "email": "CharlesEmmanuel@hotmail.com.br",
+        "password": "$2y$12$CD2OSn0.YbQMRKuo9uKpme\/AlZimmpSUNaSsGBxxU8M4ijsSxE6ra",
+        "data_login": "21:42:15 08\/10\/2025",
+        "token": "7dbebe1bc531c89c4eac19b6fa0ae49e",
+        "emissor": "Charles Darwin",
+        "pontos": 0,
+        "imageNum": 3
+    }
+]
